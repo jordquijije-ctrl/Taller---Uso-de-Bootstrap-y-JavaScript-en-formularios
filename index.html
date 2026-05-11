@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Solicitudes de Permisos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        html, body {
+            height: 100%;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        main {
+            flex: 1;
+        }
+    </style>
+</head>
+<body class="bg-light">
+
+    <header class="bg-dark text-white text-center p-3">
+        <h2>Lección: Registro de Solicitudes de Permisos</h2>
+        <p>Alumno: Russell Jordy Quijije Camacho</p>
+        <p>Materia: Desarrollo de Aplicaciones Web | SOF-S-MA-6-3</p>
+    </header>
+
+    <main class="container my-4">
+        <div class="card shadow-sm mx-auto col-lg-6"> 
+            <div class="card-body">
+                
+                <form id="formulario">
+                    
+                    <div class="mb-3">
+                        <label for="cedula" class="form-label fw-bold">Cédula:</label>
+                        <input type="text" id="cedula" class="form-control" placeholder="Ingrese su cédula" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="nombre" class="form-label fw-bold">Nombre:</label>
+                        <input type="text" id="nombre" class="form-control" placeholder="Ingrese sus nombres" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="apellido" class="form-label fw-bold">Apellido:</label>
+                        <input type="text" id="apellido" class="form-control" placeholder="Ingrese sus apellidos" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="fechaInicio" class="form-label fw-bold">Fecha de Inicio:</label>
+                        <input type="date" id="fechaInicio" class="form-control" required>
+                    </div>
+
+                    <div class="mb-3">
+                        <label for="fechaFin" class="form-label fw-bold">Fecha Fin:</label>
+                        <input type="date" id="fechaFin" class="form-control" required>
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-center mt-4">
+                        <button type="submit" class="btn btn-primary">Agregar Solicitud</button>
+                        <div class="btn btn-secondary pe-none">
+                            Solicitudes registradas: <span id="contador" class="badge bg-light text-dark ms-1">0</span>
+                        </div>
+                    </div>
+                </form>
+
+            </div>
+        </div>
+
+        <div class="card shadow-sm mx-auto col-lg-10 mt-4">
+            <div class="card-body overflow-auto">
+                <table class="table table-bordered table-striped table-hover mb-0">
+                    <thead class="table-light text-center">
+                        <tr>
+                            <th>Cédula</th>
+                            <th>Nombre</th>
+                            <th>Apellido</th>
+                            <th>Fecha de Inicio</th>
+                            <th>Fecha Fin</th>
+                            <th>Acción</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tablaSolicitudes" class="text-center">
+                        </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-dark text-white text-center p-3 mt-auto">
+        &copy; 2026 Registro de Permisos - Todos los derechos reservados
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
